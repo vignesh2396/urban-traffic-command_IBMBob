@@ -1,30 +1,30 @@
 # ── Core AI / Agentic Framework ───────────────────────────────────────────────
-langgraph>=0.2.0
-langchain-core>=0.3.0
-google-genai>=1.0.0
+langgraph==1.2.16
+langchain-core==1.7.0
+google-genai==2.34.0
 
 # ── RAG / Vector Store ────────────────────────────────────────────────────────
 # chromadb requires onnxruntime which has no wheel for Python 3.15.
 # Install with: pip install chromadb --no-deps
 # Then install its other deps: pip install -r requirements-chromadb-deps.txt
-chromadb>=0.5.0
+chromadb==1.5.9
 
 # ── UI ────────────────────────────────────────────────────────────────────────
-streamlit>=1.37.0
+streamlit==1.66.1
 
 # ── Utilities ─────────────────────────────────────────────────────────────────
-requests>=2.32.0
-python-dotenv>=1.0.0
-pydantic>=2.7.0
-pandas>=2.2.0
-numpy>=1.26.0
+requests==2.34.2
+python-dotenv==1.2.4
+pydantic==2.14.1
+pandas==3.1.0
+numpy==2.5.4
 
 # ── Video / Image generation ──────────────────────────────────────────────────
-moviepy>=1.0.3
-pillow>=10.0.0
+moviepy==1.0.3
+pillow==13.0.0
 
 # ── Testing ───────────────────────────────────────────────────────────────────
-pytest>=8.2.0
+pytest==9.2.0
 
 
 # ── Guardrails & Performance Dashboard ───────────────────────────────────────
@@ -33,5 +33,5 @@ pytest>=8.2.0
 
 
 # ── Code quality / Security ───────────────────────────────────────────────────
-ruff>=0.5.0
-pip-audit>=2.7.0
+ruff==0.17.7
+pip-audit==2.7.0
